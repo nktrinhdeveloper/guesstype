@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": 
+  [
+    {
+      "name": "C++ Launch",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/prog.exe",
+      "args": ["--h", "--b", "128", "C:\\Users\\Admin\\Desktop\\cpp\\guesstype\\sample\\1.jpeg"],
+      "environment": [{ "name": "config", "value": "Debug" }],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
